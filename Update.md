@@ -23,6 +23,7 @@ In ogni caso prima di fare un aggiornamento è necessario fare un Backup complet
 Una volta eseguito il backup e letto le release notes si può procedere con l'aggiornamento facendo tutti i salti di versione necessari e nel contempo eseguendo i passaggi necessari.    
 Per passare a una versione specifica è sufficente modificare il file `config/version` inserendo la versione a cui vogliamo aggiornare e poi avviare i servizi eseguendo `sudo bin/up`. Si avvierà un download e alla fine si avvieranno i servizi e potremo controllare da qua se tutto sta funzionando correttamente e testare anche dal sito web.    
 In caso ci siano errori e desideriamo tornare alla versione precedente dovremo eseguire un'operazione di restore come indicato nella [guida restore].   
+Se si riscontra un errore in cui l'aggiornamento sembra interrompersi e poi nei sucessivi tentativi di avvio si riscontrano errori suggerisco di controllare se lo spazio su disco è sufficente e in caso in cui serva spazio si può o espandere oppure (anche se lo sconsiglio per motivazioni di backup) si possono cancellare i vecchi container docker delle versioni precedenti utilizzando il comando `docker prune`, cerca informazioni online.
 
 Per vedere un esempio di processo di update puoi leggere il [processo update]
 
