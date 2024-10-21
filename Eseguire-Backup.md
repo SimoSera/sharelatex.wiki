@@ -8,7 +8,9 @@ Il backup deve comprendere 3 componenti:
 Prima di fare il backup bisogna assicurarsi che nessun utente stia utilizzando Overleaf, ???(parte da verificare) per fare questo possiamo semplicemente chiedere a tutti gli utenti di disconnettersi e poi fermare il container nginx `sudo bin/stop nginx` ???
 
 ### MongoDB:   
-I dati del database MongoDB sono facili da salvare, dalla directory `overleaf/` possiamo creare un dump del database con il tool mongodump eseguendo il seguente comando `sudo bin/docker-compose exec -T mongo  mongodump --archive --gzip  > ../backups/dump.gz` (`../backup/dump.gz` è il percorso che ho scelto io).
+I dati del database MongoDB sono facili da salvare, dalla directory `overleaf/` possiamo creare un dump del database con il tool mongodump eseguendo il seguente comando    
+`sudo bin/docker-compose exec -T mongo  mongodump --archive --gzip  > ../backups/dump.gz`   
+`../backups/dump.gz` è il percorso che ho scelto io per il backup.
 
 **Dopo questo update dovresti fermare i servizi usando:**   
 **`sudo bin/stop`**
