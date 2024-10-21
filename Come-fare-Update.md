@@ -20,18 +20,8 @@ In generale la regola da seguire è quelle che se stai aggiornando da una versio
 
 In ogni caso prima di fare un aggiornamento è necessario fare un Backup.
 
-## Backup ([ref](https://github.com/overleaf/overleaf/wiki/Data-and-Backups)):   
-Il backup deve comprendere 3 componenti:
-* MongoDB
-* Redis
-* Overleaf Filesystem data
 
 
-Prima di fare il backup bisogna assicurarsi che nessun utente stia utilizzando Overleaf, ???(parte da verificare) per fare questo possiamo semplicemente chiedere a tutti gli utenti di disconnettersi e poi fermare il container nginx `sudo bin/stop nginx` ???
 
-### MongoDB:   
-I dati del database MongoDB sono facili da salvare, dalla directory `overleaf/` possiamo creare un dump del database con il tool mongodump eseguendo il seguente comando `sudo bin/docker-compose exec -T mongo  mongodump --archive --gzip  > ../backups/dump.gz` (`../backup/dump.gz` è il percorso che ho scelto io).
 
-### Redis:
-Per prima cosa controlla la versione di Overleaf (`cat config/version`) se è sopra a `5.1.0` allora dovresti star usando la??????????????????
-Per il backup di Redis possiamo seguire la [Guida ufficiale](https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/#how-i-can-switch-to-aof-if-im-currently-using-dumprdb-snapshots) 
+
