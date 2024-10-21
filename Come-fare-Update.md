@@ -1,5 +1,6 @@
-Il toolkit fornisce un modo per aggiornare `bin/upgrade`.  
-Questo comando per prima cosa cerca eventuali aggiornamenti del toolkit e poi eventuali aggiornamenti di Overleaf.
+# Aggiornamento con bin/upgrade
+Il toolkit fornisce un eseguibile per aggiornare `bin/upgrade`.  
+Questo comando per prima cosa cerca eventuali aggiornamenti del toolkit e poi eventuali aggiornamenti di Overleaf ma bisogna fare molta attenzione nell'usarlo, leggi i paragrafi seguenti.
 
 # Aggiornamento Toolkit: 
 Il toolkit in generale può essere aggiornato senza problemi dato che la versione del toolkit è separata riseptto a Overleaf, come scritto nella [documentazione upgrade](https://github.com/overleaf/toolkit/blob/master/doc/upgrading.md).
