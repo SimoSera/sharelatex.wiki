@@ -10,4 +10,6 @@ Overleaf è costituito da 4 docker container:
 *  nginx: instanza [nginx](https://nginx.org/), è il server HTTP/HTTPS che si occupa di fornire l'interfaccia web per accedere all'applicazione.
 
 Di base il toolkit gestisce tutti i container, tuttavia se si vogliono utilizzare container esterni è possibile farlo.
-Consiglio di leggere anche [struttura e funzionamento toolkit]
+Consiglio di leggere anche: [Funzionamento di Overleaf Toolkit](https://github.com/SimoSera/sharelatex/wiki/Funzionamento-di-Overleaf-Toolkit)
+
+ref: https://github.com/overleaf/overleaf/wiki/Data-and-Backups#data-storage  
