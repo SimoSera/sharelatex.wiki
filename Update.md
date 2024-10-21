@@ -16,9 +16,16 @@ Questo passaggio può sembrare semplice a prima vista ma spesso per fare un aggi
 
 Mi raccomando **NON** ignorare il warning, leggendo le [release notes](https://github.com/overleaf/overleaf/wiki#release-notes) si può capire facilmente che saranno di sicuro necessari altri passaggi.
 
-In generale la regola da seguire è quelle che se stai aggiornando da una versione N.* a una versione N.* non ci dovrebbero essere problemi ma se si prova ad aggiornare a una versione N.*.* a una N+1.*.* (major release) sono necessari altri passaggi.
+In generale la regola da seguire è quelle che se stai aggiornando da una versione N.* a una versione N.* probabilmente non è un problema, ma se si prova ad aggiornare a una versione N.*.* a una N+1.*.* (major release) molto probabilmente sono necessari altri passaggi.
 
-In ogni caso prima di fare un aggiornamento è necessario fare un Backup.
+In ogni caso prima di fare un aggiornamento è necessario fare un Backup completo, segui la [guida Backup](https://github.com/SimoSera/sharelatex/wiki/Eseguire-Backup).   
+
+Una volta eseguito il backup e letto le release notes si può procedere con l'aggiornamento facendo tutti i salti di versione necessari e nel contempo eseguendo i passaggi necessari.    
+Per passare a una versione specifica è sufficente modificare il file `config/version` inserendo la versione a cui vogliamo aggiornare e poi avviare i servizi eseguendo `sudo bin/up`. Si avvierà un download e alla fine si avvieranno i servizi e potremo controllare da qua se tutto sta funzionando correttamente e testare anche dal sito web.    
+In caso ci siano errori e desideriamo tornare alla versione precedente dovremo eseguire un'operazione di restore come indicato nella [guida restore].   
+
+Per vedere un esempio di processo di update puoi leggere il [processo update]
+
 
 
 
