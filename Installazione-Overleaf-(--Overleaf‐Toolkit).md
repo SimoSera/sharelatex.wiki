@@ -3,7 +3,7 @@
 
 ## Installazione Dependencies
 Le dependencies sono solo docker e bash. Bash dovrebbe essere già presente se state usando Ubuntu server. Per instalalre docker si deve eseguire il comando        
-`$ sudo apt install docker`
+`sudo apt install docker`
 
 ## Installazione toolkit:
 Per scaricare il toolkit è sufficente seguire questo comando che sscarica il toolkit da github:   
