@@ -1,4 +1,4 @@
-Overleaf, in passato chiamato sharelatex, è un progetto Open Source che permette la creazione, gestione e modifica di file LaTeK con una semplice interfaccia web.   
+Overleaf, in passato chiamato sharelatex, è un progetto Open Source che permette la creazione, gestione e modifica di file LaTeX con una semplice interfaccia web.   
 
 Attraverso l' [Overleaf Toolkit](https://github.com/overleaf/toolkit) è possibile installare, aggiornare e in generale gestire Overleaf.   
 Overleaf funziona utilizzando [docker-compose](https://docs.docker.com/compose/), tool che permette di definire e eseguire appliczioni che utilizzano più [docker containers](https://www.docker.com/resources/what-container/).  
