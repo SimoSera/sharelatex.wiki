@@ -2,7 +2,7 @@
 **NB**: questo è stato scritto ad ottobre 2024, quando l'ultima versione di overleaf era la 5.1.1, quindi le informazioni potrebbero non essere accurate per versioni future del toolkit
 
 ## Struttura:  
-quandro avremo installato il toolkit e di seguito overleaf avremo una directory `overleaf/`, nel mio caso il suo percorso è `/home/<utente>/overleaf/`.
+quandro avremo installato il toolkit e di seguito overleaf avremo una directory `overleaf/`, nel mio caso il suo percorso è `/home/<utente>/overleaf/` ma per nuove installazioni dovrebbe essere `/home/<utente>/overleaf-toolkit/`.
 
 All'interno della cartella overleaf è presente la seguente gerarchia:
 ![image](https://github.com/user-attachments/assets/98926da4-9bb1-43cf-95b0-896330970fec)
