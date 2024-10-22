@@ -25,9 +25,13 @@ Per passare a una versione specifica è sufficente modificare il file `config/ve
 In caso ci siano errori e desideriamo tornare alla versione precedente dovremo eseguire un'operazione di restore come indicato nella [guida restore].   
 Se si riscontra un errore in cui l'aggiornamento sembra interrompersi e poi nei sucessivi tentativi di avvio si riscontrano errori suggerisco di controllare se lo spazio su disco è sufficente e in caso in cui serva spazio si può o espandere oppure (anche se lo sconsiglio per motivazioni di backup) si possono cancellare i vecchi container docker delle versioni precedenti utilizzando il comando `docker prune`, cerca informazioni online.
 
-Per vedere un esempio di processo di update puoi leggere il [processo update]
+Per vedere un esempio di processo di update puoi leggere il [processo update].    
+Come già detto per aggiornare Overleaf potrebbero essere necessari altri passaggi, questi sono descritti nelle sezioni sottostanti.
 
 
+# Aggiornamento MongoDB:
+Le istruzioni per eseguire l'aggiornamento di MongoDB posso essere trovate in [Updating Mongo version](https://github.com/overleaf/overleaf/wiki/Updating-Mongo-version).    
+È sempre suggerito eseguire un backup del database in quanto in caso di problemi durante l'aggiornamento i dati potrebbero danneggiarsi.    
 
 
 
