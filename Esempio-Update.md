@@ -75,6 +75,7 @@ CAmbiare versione è abbstanza semplice in quanto gli unici passaggi necessari s
 * Avviare i container con il comando `sudo bin/up` o `sudo bin/up -d`   
 
 Eseguiti questi passaggi e verficato il funzionamento si può proseguire con la Full Project History Migration.
+
 ### Full Project History Migration:
 Le istruzioni per questa sezione posso essere trovate nella [pagina ufficiale](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration).   
 
@@ -91,3 +92,25 @@ In qualche release successiva all'introduzione dello script per la full history 
 `sudo bin/docker-compose exec sharelatex /bin/bash -c "cd /overleaf/services/web; node scripts/history/clean_sl_history_data.js"`    
 
 ## Aggiornamento da `3.5.13` a `4.0.1`:
+Aggiornare alla versione `4.0.1` partendo dalla versione 3.5.13 è più sempllice siccome gli unici due passaggi sono:   
+* cambiare la versione di Redis    
+* aggiornare overleaf alla versione `4.0.1`
+### Cambiamento della versione di Redis alla verisone `6.2`
+Siccome prima della versione `4.0.1`, nel file `overleaf.rc`, non veniva specificata né l'immagine di Redis né la sua versione è necessarrio aggiungere una riga al file:    
+`REDIS_IMAGE=redis:6.2`   
+dove `redis` è il nome dell'immagine docker e `6.2` è la versione di Redis.
+
+###Aggiornamento Overleaf da 3.5.13 a 4.0.1:
+La procedura per cambiare la versione di Overleaf è sempre la stessa per qualsiasi versione quindi sarà sufficente scrivere nel file `config/overleaf.rc`:   
+`4.0.1`   
+per poi avviare overleaf con il comando:    
+`sudo bin/up -d`    
+e una volta finita l'installazione Overleaf sarà aggiornato.   
+
+Questo passo d'ora in poi lo rissumerò in quanto è sempre uguale, sarà sufficente cambiare il numero della versione.   
+
+
+
+## Aggiornamento da `4.0.1` a `4.2.8`:
+Aggiornare mongo da 4.4 a 5.0 + aggiornamento + eseguire lo script per liberare più spazio
+
