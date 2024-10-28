@@ -100,7 +100,7 @@ Siccome prima della versione `4.0.1`, nel file `overleaf.rc`, non veniva specifi
 `REDIS_IMAGE=redis:6.2`   
 dove `redis` è il nome dell'immagine docker e `6.2` è la versione di Redis.
 
-###Aggiornamento Overleaf da 3.5.13 a 4.0.1:
+### Aggiornamento Overleaf da 3.5.13 a 4.0.1:
 La procedura per cambiare la versione di Overleaf è sempre la stessa per qualsiasi versione quindi sarà sufficente scrivere nel file `config/overleaf.rc`:   
 `4.0.1`   
 per poi avviare overleaf con il comando:    
@@ -114,3 +114,11 @@ Questo passo d'ora in poi lo rissumerò in quanto è sempre uguale, sarà suffic
 ## Aggiornamento da `4.0.1` a `4.2.8`:
 Aggiornare mongo da 4.4 a 5.0 + aggiornamento + eseguire lo script per liberare più spazio
 
+## Aggiornamento da 4.2.8 a 5.0.3:
+aggiornare + rimuovi da variables.env la linea TEXMFVAR=/var/lib/sharelatex/tmp/texmf-var (richiesto se provi a eseguire sudo bin/up)
+
+## Aggiornamento da 5.0.3 a 5.2.1:
+aggiornare mongo da 5.0 a 6.0 + aggiornamento
+
+
+## Instalalzione texlive full
