@@ -113,6 +113,10 @@ Questo passo d'ora in poi lo rissumerò in quanto è sempre uguale, sarà suffic
 
 ## Aggiornamento da `4.0.1` a `4.2.8`:
 Aggiornare mongo da 4.4 a 5.0 + aggiornamento + eseguire lo script per liberare più spazio
+Per aggiornare dall'immagine versione `4.0.1` all'immagine versione `4.2.8` è prima necessario aggiornare MongoDB nel container mongo dalla versione `4.4` alla `5.0`.    
+Per questo cambio di versione di MongoDB non è necessario fare nessun salto di versione nel mezzo.   
+Quindi si può proseguire con il solito metodo all'aggiornamento di MongoDB.    
+Una volta finito l'aggiornamento di MongoDB si può procedere direttamente, sempre con il solito metodo, ad aggiornare l'imamgine alla versione 4.2.8
 
 ## Aggiornamento da 4.2.8 a 5.0.3:
 aggiornare + rimuovi da variables.env la linea TEXMFVAR=/var/lib/sharelatex/tmp/texmf-var (richiesto se provi a eseguire sudo bin/up)
