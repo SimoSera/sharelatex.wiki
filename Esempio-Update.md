@@ -1,13 +1,13 @@
-# Il mio processo di Update da 3.0.1 a 5.1.1(latest)
+# Il mio processo di Update da 3.0.1 a 5.2.1(latest)
 
 In questo file son descritti tutti i passaggi e i comandi che ho eseguito per effettuare l'aggiornamento.     
-Come descritto nel file sulla procedura di [Update](https://github.com/SimoSera/sharelatex/wiki/Update), sono necessari vari passaggi per aggiornare dalla versione `3.0.1` all'ultima versione, ossia la `5.1.1`.     
+Come descritto nel file sulla procedura di [Update](https://github.com/SimoSera/sharelatex/wiki/Update), sono necessari vari passaggi per aggiornare dalla versione `3.0.1` all'ultima versione, ossia la `5.2.1`.     
 In particolare dovermo:    
 * Aggiornare da `3.0.1` a `3.5.13`, che richiede l'aggiornamento di MongoDB da `4.0` a `4.2` e poi a `4.4` e di effettuare il processo di Full History Migration.
 * Aggiornare da `3.5.13` a `4.0.1`, che richiede l'aggiornamento di Redis alla versione `6.2`.
 * Aggiornare da `4.0.1` a `4.2.8`.
 * Aggiornare da `4.2.8` a `5.0.3`.
-* Aggiornare da `5.0.3` a `5.1.1`, che richiede l'aggirnamento di MongoDB da `4.4` a `5.0` e poi a `6.0`.   
+* Aggiornare da `5.0.3` a `5.2.1`, che richiede l'aggirnamento di MongoDB da `4.4` a `5.0` e poi a `6.0`.   
 
 In reltà non è specificato che sia necessario di aggiornare alla prima versione della major version, quindi nulla impedirebbe di aggiornare da `3.5.13` a `4.2.8`, tuttavia non è specificato neanche se questa sia una pratica consigliata o in generale se sia una procedura possibile.     
 Quindi per restare sul sicuro ho preferito aggiornare alla prima versione delle major release in modo da evitare evnetuali problemi.    
@@ -113,14 +113,21 @@ Questo passo d'ora in poi lo rissumerò in quanto è sempre uguale, sarà suffic
 
 ## Aggiornamento da `4.0.1` a `4.2.8`:
 Aggiornare mongo da 4.4 a 5.0 + aggiornamento + eseguire lo script per liberare più spazio
-Per aggiornare dall'immagine versione `4.0.1` all'immagine versione `4.2.8` è prima necessario aggiornare MongoDB nel container mongo dalla versione `4.4` alla `5.0`.    
-Per questo cambio di versione di MongoDB non è necessario fare nessun salto di versione nel mezzo.   
-Quindi si può proseguire con il solito metodo all'aggiornamento di MongoDB.    
-Una volta finito l'aggiornamento di MongoDB si può procedere direttamente, sempre con il solito metodo, ad aggiornare l'imamgine alla versione 4.2.8
+Per questo salto di versione non è necessario aggiornare MongoBD o altre cose, sarà sufficente aggiornare l'imamgine.      
+Nella versione 4.2.x è stato aggiunto uno script per rimuovere altri file inutili relativi alla Full Project History Migration (una parte erano già stati tolti nella versione 3.5.13).     
+Quindi, dopo aver aggiornato l'immagine come al solito, si può eseguire lo scrcipt con il seguente comando:    
+`	sudo bin/docker-compose exec sharelatex /bin/bash -c "cd /overleaf/services/web; node scripts/history/clean_sl_history_data.js"
+`
 
 ## Aggiornamento da 4.2.8 a 5.0.3:
-aggiornare + rimuovi da variables.env la linea TEXMFVAR=/var/lib/sharelatex/tmp/texmf-var (richiesto se provi a eseguire sudo bin/up)
+bin/rename-env-vars-5-0 + aggiornare + rimuovi da variables.env la linea TEXMFVAR=/var/lib/sharelatex/tmp/texmf-var (richiesto se provi a eseguire sudo bin/up) + mongo a 5.0
+Per la versione `5.x.x`, prima di aggiornare è assolutamente necessario eseguire il file `bin/rename-env-vars-5-0` che cambia i nomi ad alcune variabili nei file di configurazione (dentro la directory `config/`). Inoltre è necessario anche rimuovere la varaibile `TEXMFVAR=..` dal file `config/variables.env`.    
 
+Una volta eseguitoa anche l'aggiornamento dell'immagine nel solito modo, si dovrebbe anche aggiornare MongoDB alla versione 
+Per aggiornare dall'immagine versione `4.0.1` all'immagine versione `4.2.8` è prima necessario aggiornare MongoDB nel container mongo dalla versione `4.4` alla `5.0`.    
+Per questo cambio di versione di MongoDB non è necessario fare nessun salto di versione nel mezzo.   
+
+Quindi si può proseguire con il solito metodo all'aggiornamento di MongoDB.    
 ## Aggiornamento da 5.0.3 a 5.2.1:
 aggiornare mongo da 5.0 a 6.0 + aggiornamento
 
