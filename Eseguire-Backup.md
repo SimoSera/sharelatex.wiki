@@ -1,4 +1,4 @@
-## Backup ([ref](https://github.com/overleaf/overleaf/wiki/Data-and-Backups)):   
+## Backup (red:https://github.com/overleaf/overleaf/wiki/Data-and-Backups):   
 Il backup deve comprendere 3 componenti:
 * MongoDB
 * Redis
